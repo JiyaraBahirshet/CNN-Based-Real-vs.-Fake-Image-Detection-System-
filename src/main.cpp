@@ -121,7 +121,7 @@ int main()
     double bestAcc = 0;
     cv::setUseOptimized(true);
     cv::setNumThreads(4);
-    int MODE = 3;
+    int MODE = 2;
     /*
     MODE = 1 → TRAIN + TEST
     MODE = 2 → ONLY TEST
